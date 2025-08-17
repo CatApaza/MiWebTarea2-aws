@@ -1,0 +1,94 @@
+/* Importar Font Awesome para íconos */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css');
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 400px;
+    max-width: 90%;
+    margin: 60px auto;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #555;
+}
+
+form input[type="text"],
+form input[type="email"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: all 0.2s ease-in-out;
+}
+
+form input[type="text"]:focus,
+form input[type="email"]:focus {
+    border-color: #007BFF;
+    outline: none;
+    box-shadow: 0 0 8px rgba(0,123,255,0.5);
+}
+
+button, .btn-back {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s ease-in-out;
+    text-decoration: none;
+}
+
+/* Botón Actualizar */
+button {
+    background-color: #28a745;
+    color: #fff;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+button::before {
+    content: "\f044"; /* Icono de lápiz */
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+}
+
+/* Botón Volver */
+.btn-back {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+.btn-back:hover {
+    background-color: #5a6268;
+}
+
+.btn-back::before {
+    content: "\f060"; /* Icono de flecha izquierda */
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+}

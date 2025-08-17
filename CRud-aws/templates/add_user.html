@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Agregar Usuario</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilos/stylesadd.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Agregar Usuario</h1>
+        <form method="POST" action="/add">
+            <label for="nombre">Nombre:</label>
+            <input type="text" name="nombre" id="nombre" required>
+
+            <label for="correo">Correo:</label>
+            <input type="email" name="correo" id="correo" required>
+
+            <button type="submit">Agregar</button>
+            <a href="{{ url_for('index') }}" class="btn-back">Volver</a>
+        </form>
+    </div>
+</body>
+</html>

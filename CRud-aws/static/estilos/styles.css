@@ -1,0 +1,92 @@
+/* Importar Font Awesome para iconos */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css');
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    /* Imagen de fondo desde URL */
+    background-image: url('https://www.xtrafondos.com/wallpapers/casa-kame-de-dragon-ball-3963.jpg');
+    background-size: cover;       /* cubrir toda la pantalla */
+    background-position: center;  /* centrada */
+    background-repeat: no-repeat; /* que no se repita */
+
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: #fff;
+    background-color: #007BFF;
+    padding: 10px 20px;
+    border-radius: 8px;
+    display: inline-block;
+    margin-bottom: 20px;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+a:hover {
+    background-color: #0056b3;
+}
+
+/* Tabla centrada */
+table {
+    margin: 0 auto 40px auto; /* centrado horizontal */
+    border-collapse: collapse;
+    width: 80%;
+    max-width: 800px;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background-color: #007BFF;
+    color: #fff;
+    font-weight: 600;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Estilo para links de acciones */
+td a {
+    margin: 0 5px;
+    padding: 6px 12px;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+td a[href^="/update"] {
+    background-color: #28a745;
+}
+
+td a[href^="/update"]:hover {
+    background-color: #218838;
+}
+
+td a[href^="/delete"] {
+    background-color: #dc3545;
+}
+
+td a[href^="/delete"]:hover {
+    background-color: #c82333;
+}
